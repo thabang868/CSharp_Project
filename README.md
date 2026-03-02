@@ -7,7 +7,7 @@
 
 ## Overview
 
-The **Candidate Management System (CMS)** is a full-featured Windows Forms desktop application for managing interns (candidates), supervisors (managers), projects, and departments at Gijima ICT. It integrates **Azure OpenAI (gpt-4o-mini)** for an intelligent role-aware AI assistant, an AI Innovation Hub showcasing GenAI use cases, a private direct messaging system, and real-time live data synchronisation across all users — regardless of geographic location (all 9 South African provinces and worldwide).
+The **Candidate Management System (CMS)** is a full-featured Windows Forms desktop application for managing interns (candidates), supervisors (managers), projects, and departments. It integrates **Azure OpenAI (gpt-4o-mini)** for an intelligent role-aware AI assistant, an AI Innovation Hub showcasing GenAI use cases, a private direct messaging system, and real-time live data synchronisation across all users — regardless of geographic location (all 9 South African provinces and worldwide).
 
 ---
 
