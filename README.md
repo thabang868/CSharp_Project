@@ -729,8 +729,8 @@ Double-click `InternManagementSystem.exe` (from your Desktop shortcut or `bin\De
 ### **Step 2: Login**
 
 **Admin User (Default):**
-- **Username:** `thabang`
-- **Password:** `Connected@2025`
+- **Username:** `*********`
+- **Password:** `*******`
 
 **Create New User:**
 1. On login screen, click **"Register as Candidate"** or **"Create Manager Account"**
