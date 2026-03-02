@@ -946,6 +946,3 @@ The AI Innovation Hub in this system demonstrates how organisations can:
 4. Market opportunities to the right candidates automatically
 5. Scale talent programmes globally with AI-assisted reach
 
----
-
-**Licence:** Internal use — Gijima ICT · &copy; 2026 Thabang Maleka. All rights reserved.
