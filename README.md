@@ -1,6 +1,6 @@
 # Candidate Management System (CMS)
 
-> **Gijima ICT  ·  Enterprise Talent & Internship Management Platform**
+> Enterprise Talent & Internship Management Platform**
 > Built to PhD-level engineering standards — clean architecture, role-based security, real-time data sync, and Azure OpenAI integration.
 
 ---
